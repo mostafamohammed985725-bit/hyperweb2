@@ -1,0 +1,69 @@
+!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>موقعي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>مرحبا بكم</h1>
+    <p>واجهة تجريبية</p>
+</header>
+
+<main>
+    <!-- الأزرار الأساسية -->
+    <div class="buttons">
+        <button onclick="btn('الرئيسية')">الرئيسية</button>
+        <button onclick="btn('عن الموقع')">عن الموقع</button>
+        <button onclick="btn('تواصل')">تواصل</button>
+    </div>
+
+    <!-- رسالة الميزات القادمة -->
+    
+    <div id="future-features">
+        <p>قريبًا يتم فتح باقي الميزات 🚀</p>
+    </div>
+</main>
+
+<footer>
+    <p>مصمم الموقع: علي محمد محمود</p>
+    <p>تم إنشاء هذا الموقع من المطور: علي محمد محمود</p>
+    <p>يوم الأحد: 11/1/2025</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="data.js"></script>
+</body>
+</html> 
+<section id="discord-bot">
+    <h2>Hyper Bot 🤖</h2>
+    <img src="bot-avatar.png" alt="Bot Avatar" width="100">
+    
+    <div id="bot-info">
+        <p>الحالة: <span id="bot-status">متصل</span></p>
+        <p>عدد الخوادم: <span id="bot-servers">123</span></p>
+        <p>آخر تحديث: <span id="bot-update">قريبًا</span></p>
+    </div>
+
+    <div id="bot-commands">
+        <h3>الأوامر التجريبية</h3>
+        <button onclick="alert('!ping')">!ping</button>
+        <button onclick="alert('!help')">!help</button>
+        <button onclick="alert('!info')">!info</button>
+    </div>
+
+    <p>قريبًا سيتم تفعيل باقي ميزات البوت 🚀</p>
+</section>
+<!-- Hyper Bot -->
+<div id="hyper-bot">
+  <div id="hyper-header">Hyper Bot</div>
+  <div id="hyper-messages"></div>
+  <div id="hyper-input">
+    <input type="text" id="userInput" placeholder="اكتب سؤالك...">
+    <button onclick="sendMessage()">إرسال</button>
+  </div>
+</div>
